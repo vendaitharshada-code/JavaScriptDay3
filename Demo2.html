@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #n1,#n2{
+            background-color: yellow;
+        }
+        #res{
+            background-color: yellowgreen;
+        }
+    </style>
+    <script>
+        function add(){
+            var num1=document.getElementById('n1').value;
+            var num1=document.getElementById('n2').value;
+            var sum=parseInt(num1)+parseInt(num2);
+            document.getElementById('res').value=sum;
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <table>
+        <tr>
+            <td>Num1</td>
+            <td><input type="text" id="n1"></td>
+        </tr>
+        <tr>
+            <td>Num2</td>
+            <td><input type="text" id="n2"></td>
+        </tr>
+        <tr>
+            <td>Result</td>
+            <td><input type="text" id="res"></td>
+        </tr>
+        <tr>
+            <td><input type="reset"></td>
+            <td><input type="button" value="add" onclick="add()"></td>
+        </tr>
+        </table>
+    </form>
+    
+</body>
+</html>
